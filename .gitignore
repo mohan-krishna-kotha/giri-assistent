@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env/
+*.env
+
+# Playwright cache or binaries
+playwright/
+**/driver/
+node_modules/
+
+# macOS system files
+.DS_Store
+
+# Models or large files
+*.bin
+*.model
+*.pb
+*.zip
+*.tar.gz
